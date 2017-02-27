@@ -16,7 +16,7 @@ The project is based an a RasPi 2B+ including a 16GB SDcard and a 16GB USBstick
 * GY 271    => Compass for weather vane
 * PFC 8583  => counter for reed contacts of anemometer
 
-### compleated
+### completed
 * Installing the software
 * creaing the database
 * Indoor measuring with BME 280
