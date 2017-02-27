@@ -25,4 +25,4 @@ The project is based an a RasPi 2B+ including a 16GB SDcard and a 16GB USBstick
 * Installing the software
 * creaing the database
 * Indoor measuring with BME 280
-* building he web pages
+* building the web pages
