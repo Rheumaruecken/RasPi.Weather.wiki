@@ -27,3 +27,4 @@ The project is based an a RasPi 2B+ including a 16GB SDcard and a 16GB USBstick
 * connecting the BME 280 and starting indoor measuring
 * building the web pages
 * connecting the mini I2C-OLED-Display and display the indor values
+* connecting the GY 271
