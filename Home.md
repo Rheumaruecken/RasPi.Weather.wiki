@@ -16,9 +16,11 @@ The project is based an a RasPi 2B+ including a 16GB SDcard and a 16GB USBstick
 * OLED display 
 
 ### outdoor
-* BME 280   => temperature, Humity, Pressure
-* GY 271    => Compass for weather vane
-* PFC 8583  => counter for reed contacts of anemometer
+* BME 280    => temperature, Humity, Pressure
+* GY 271     => Compass for weather vane
+* PFC 8583   => counter for reed contacts of anemometer
+* Rainsensor =>
+* BHF1750FVI => Lightsensor
 
 
 ### completed
